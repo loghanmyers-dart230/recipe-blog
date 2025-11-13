@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Chocolate Chip Cookies Recipe</title>
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.9.0/lib/p5.min.js"></script>
+  <style>
+    body { font-family: Arial; background-color: #fffaf3; margin: 20px; }
+    h1, h2 { text-align: center; }
+    table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+    caption { font-weight: bold; margin-bottom: 8px; }
+    th, td { border: 1px solid #d2b48c; padding: 10px; vertical-align: top; }
+    ul, ol { margin: 0; padding-left: 20px; }
+    img { width: 100%; border-radius: 6px; }
+    figcaption { text-align: center; font-style: italic; font-size: 0.9em; }
+    #sketch-holder { text-align: center; }
+  </style>
+</head>
+<body>
+
+  <h1>Chocolate Chip Cookies</h1>
+ 
+
+  <!-- Table 1: Recipe -->
+  <table>
+    <caption>Recipe Overview — Prep: 15 min | Bake: 10 min | Servings: 24 cookies</caption>
+    <tr>
+      <th>Recipe Name</th>
+      <td>Chocolate Chip Cookies</td>
+    </tr>
+    <tr>
+      <th>Ingredients</th>
+      <td>
+        <ul>
+          <li>2¼ cups all-purpose flour</li>
+          <li>1 tsp baking soda</li>
+          <li>1 cup butter, softened</li>
+          <li>¾ cup brown sugar</li>
+          <li>½ cup white sugar</li>
+          <li>2 eggs</li>
+          <li>2 tsp vanilla extract</li>
+          <li>2 cups chocolate chips</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <th>Steps</th>
+      <td>
+        <ol>
+          <li>Preheat oven to 375°F (190°C).</li>
+          <li>Cream together butter and sugars.</li>
+          <li>Add eggs and vanilla; mix well.</li>
+          <li>Stir in flour, baking soda, and salt.</li>
+          <li>Fold in chocolate chips.</li>
+          <li>Drop spoonfuls onto baking sheet and bake for 9–11 minutes.</li>
+        </ol>
+      </td>
+    </tr>
+    <tr>
+      <th>Allergens</th>
+      <td>Contains gluten, eggs, and dairy.</td>
+    </tr>
+    <tr>
+      <th>Nutrition Info (per cookie)</th>
+      <td>120 calories | 2g protein | 15g carbs | 6g fat</td>
+    </tr>
+    <tr>
+      <th>Tips</th>
+      <td>Chill the dough for thicker cookies or add nuts for crunch.</td>
+    </tr>
+  </table>
+
+  <!-- Table 2: Gallery + p5.js drawing -->
+  <table>
+    <caption>Cookie Gallery</caption>
+    <tr>
+      <td>
+        <figure>
+          <img src="classic-chocolate-chip-cookies.jpg">
+          <figcaption>Freshly baked cookies</figcaption>
+        </figure>
+      </td>
+      <td>
+        <figure>
+          <img src="chocolate-chip-cookies-ingredients.jpg" alt="Cookie dough close-up">
+          <figcaption>Cookie dough with chocolate chips</figcaption>
+        </figure>
+      </td>
+      <td>
+        <div id="mySketch"></div>
+        <figcaption>p5.js sketch of chocolate chip cookie</figcaption>
+      </td>
+    </tr>
+  </table>
+
+        <script src="sketch.js"></script>
+</body>
+</html>
